@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Tiagoworks
+Copyright (c) Cathryn Lavery (cathrynlavery/diagram-design, MIT)
+Copyright (c) wheresryan22 (wheresryan22/anatomy, MIT)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Atribuições de terceiros e resumo das modificações:
+
+1. diagram-design
+   - Autor: Cathryn Lavery
+   - Repositório: https://github.com/cathrynlavery/diagram-design
+   - Licença original: MIT
+
+2. anatomy
+   - Autor: wheresryan22
+   - Repositório: https://github.com/wheresryan22/anatomy
+   - Licença original: MIT
+
+Resumo das modificações realizadas por Tiagoworks:
+- Unificação das skills diagram-design e anatomy na skill modular criar-diagramas (versão 2.0.0).
+- Tradução e adaptação para português do Brasil com carregamento contextual em references/diagramas-editoriais-svg.md e references/ilustracoes-isometricas-e-vistas-explodidas.md.
+- Expansão de exemplos práticos em SVG, regras de projeção isométrica, acessibilidade e checklists de verificação.
