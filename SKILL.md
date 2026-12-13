@@ -1,6 +1,6 @@
 ---
-name: criar-diagramas
-description: "Agent Skill para criação de diagramas técnicos e ilustrações vetoriais. Acione automaticamente quando o usuário pedir diagramas visuais, fluxogramas, desenhos de arquitetura em HTML+SVG, diagramas de sequência, linhas do tempo, matrizes comparativas, infográficos técnicos, ilustrações isométricas ou vistas explodidas em SVG/WebGL. Não acione para refatoração ou decisão de arquitetura em código (programar-e-planejar), interfaces de app (criar-site-e-app), prompts de imagem IA (criador-de-prompts), OG images/vídeos 3D MP4 (criar-videos) ou gráficos estatísticos massivos."
+name: diagramas-visuais-html-svg
+description: "Agent Skill para criação de diagramas técnicos e ilustrações vetoriais. Acione automaticamente quando o usuário pedir diagramas visuais, fluxogramas, desenhos de arquitetura em HTML+SVG, diagramas de sequência, linhas do tempo, matrizes comparativas, infográficos técnicos, ilustrações isométricas ou vistas explodidas em SVG/WebGL. Não acione para refatoração ou decisão de arquitetura em código (engenharia-e-codigo-limpo), interfaces de app (criar-sites-e-web-apps), prompts de imagem IA (criador-de-prompts-para-ia), OG images/vídeos 3D MP4 (criar-videos-por-codigo) ou gráficos estatísticos massivos."
 license: MIT
 metadata:
   author: Tiagoworks

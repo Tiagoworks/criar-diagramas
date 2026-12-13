@@ -37,6 +37,6 @@ Atribuições de terceiros e resumo das modificações:
    - Licença original: MIT
 
 Resumo das modificações realizadas por Tiagoworks:
-- Unificação das skills diagram-design e anatomy na skill modular criar-diagramas (versão 2.0.0).
+- Unificação das skills diagram-design e anatomy na skill modular diagramas-visuais-html-svg (versão 2.0.0).
 - Tradução e adaptação para português do Brasil com carregamento contextual em references/diagramas-editoriais-svg.md e references/ilustracoes-isometricas-e-vistas-explodidas.md.
 - Expansão de exemplos práticos em SVG, regras de projeção isométrica, acessibilidade e checklists de verificação.
