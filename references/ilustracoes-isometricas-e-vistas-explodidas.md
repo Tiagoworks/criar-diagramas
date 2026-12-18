@@ -1,5 +1,7 @@
 # Ilustrações isométricas e vistas explodidas
 
+**Quando usar:** camadas empilhadas em profundidade, anatomia técnica, projeções isométricas/dimétricas 2:1 ou vistas explodidas em SVG/WebGL.
+
 ## Projeção dimétrica 2:1 vs. isométrica clássica
 
 Escolha **uma única projeção** para toda a cena e nunca misture os dois sistemas no mesmo desenho:

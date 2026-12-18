@@ -1,6 +1,6 @@
 ---
 name: diagramas-visuais-html-svg
-description: "Agent Skill para criação de diagramas técnicos e ilustrações vetoriais. Acione automaticamente quando o usuário pedir diagramas visuais, fluxogramas, desenhos de arquitetura em HTML+SVG, diagramas de sequência, linhas do tempo, matrizes comparativas, infográficos técnicos, ilustrações isométricas ou vistas explodidas em SVG/WebGL. Não acione para refatoração ou decisão de arquitetura em código (engenharia-e-codigo-limpo), interfaces de app (criar-sites-e-web-apps), prompts de imagem IA (criador-de-prompts-para-ia), OG images/vídeos 3D MP4 (criar-videos-por-codigo) ou gráficos estatísticos massivos."
+description: "Skill Agent Diagramas Visuais HTML+SVG: desenha diagramas técnicos e ilustrações vetoriais em HTML+SVG (ou WebGL) para explicar arquiteturas, fluxogramas, sequências, linhas do tempo, matrizes, infográficos e vistas explodidas. Otimizada para economia de janela de contexto (carregamento progressivo). Não use para interfaces (criar-sites-e-web-apps), prompts de imagem IA nem vídeos MP4."
 license: MIT
 metadata:
   author: Tiagoworks
@@ -25,6 +25,17 @@ Crie diagramas editoriais planos em HTML+SVG e ilustrações técnicas axonomét
 
 - **Diagrama editorial 2D (HTML+SVG):** use para fluxos, pipelines, arquiteturas em camadas ou C4, protocolos de sequência, timelines, matrizes 2x2 e mapas conceituais. Carregue `references/diagramas-editoriais-svg.md`.
 - **Ilustração isométrica ou vista explodida (SVG/WebGL):** use para camadas empilhadas em profundidade, anatomia física de hardware, infraestrutura em planos espaciais ou componentes separados no eixo vertical. Carregue `references/ilustracoes-isometricas-e-vistas-explodidas.md`.
+
+## Execução agêntica adaptativa
+
+Antes de desenhar, avalie os 3 pontos de análise objetivos abaixo. **Regra de decisão:** se **1 ou mais** critérios forem verdadeiros, execute no **Modo em Etapas**; só use **Modo Direto** se **TODOS** forem falsos.
+
+1. O diagrama tem mais de 6 nós ou 2 ou mais camadas/grupos distintos.
+2. Exige vista isométrica/explodida, matriz comparativa, linha do tempo densa ou cena WebGL.
+3. Há risco de sobreposição de rótulos ou cruzamento de setas/conectores sem pré-cálculo de coordenadas.
+
+- **Modo Direto (1 passada):** todos os critérios acima falsos (até 6 nós, camada única, fluxo linear curto ou ajuste pontual de rótulo/cor). Gere direto e faça checagem enxuta de `viewBox`, contraste e acessibilidade.
+- **Modo em Etapas (gates `PASS`/`CORRIGIR`):** 1 ou mais critérios verdadeiros. Divida em etapas dinâmicas (seleção do modo visual, cálculo prévio de coordenadas/oclusão, geração do SVG/HTML e inspeção visual renderizada) com gates binários (`PASS`/`CORRIGIR`). Se um gate reprovar (ex.: colisão de rótulos, corte de margem ou contraste insuficiente), aplique loop cirúrgico apenas no componente ou camada em `CORRIGIR` até fechar `PASS`.
 
 ## Fluxo de execução
 

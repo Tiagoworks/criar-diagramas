@@ -1,5 +1,7 @@
 # Diagramas editoriais em HTML e SVG
 
+**Quando usar:** fluxogramas, pipelines, arquiteturas em camadas/C4, sequências, timelines, matrizes 2x2 e mapas conceituais em HTML+SVG plano.
+
 ## Seleção rápida de arquétipo
 
 Escolha o arquétipo que corresponde à estrutura lógica do conteúdo antes de definir cores ou coordenadas:
